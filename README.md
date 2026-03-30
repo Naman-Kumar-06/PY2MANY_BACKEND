@@ -72,8 +72,7 @@ pub fn add(i: i32, j: i32) -> i64 {
 }
 ```
 
-**More Examples**: View transpiled code for all supported languages at:
-https://github.com/adsharma/py2many/tree/main/tests/expected (fib*)
+
 
 ## Quick Start: Convert Python to Rust, C++, Go & More
 
