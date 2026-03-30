@@ -78,7 +78,7 @@ https://github.com/adsharma/py2many/tree/main/tests/expected (fib*)
 ## Quick Start: Convert Python to Rust, C++, Go & More
 
 **Requirements:**
-- Python 3.8+
+- Python 3.10+
 
 **Installation:**
 
@@ -106,20 +106,6 @@ py2many --cpp=1 tests/cases/fib.py
 # Python to Go
 py2many --go=1 tests/cases/fib.py
 
-# Python to Kotlin
-py2many --kotlin=1 tests/cases/fib.py
-
-# Python to Julia
-py2many --julia=1 tests/cases/fib.py
-
-# Python to Nim
-py2many --nim=1 tests/cases/fib.py
-
-# Python to Dart
-py2many --dart=1 tests/cases/fib.py
-
-# Python to D
-py2many --dlang=1 tests/cases/fib.py
 ```
 
 **Compiling Transpiled Code:**
@@ -141,7 +127,6 @@ py2many integrates with language-specific formatters and tools:
 - `rustfmt` for Rust code formatting
 - Language-specific standard libraries and external dependencies
 
-For detailed setup instructions for each target language, see `.github/workflows/main.yml`.
 
 ## Key Features
 
@@ -160,16 +145,3 @@ For detailed setup instructions for each target language, see `.github/workflows
 - **WebAssembly**: Transpile Python to Rust for WASM deployment
 - **Embedded Systems**: Convert Python code to C++ or Rust for resource-constrained environments
 - **Cross-Platform Libraries**: Write once in Python, deploy to multiple language ecosystems
-
-## Project History
-
-Based on Julian Konchunas' [pyrs](http://github.com/konchunas/pyrs).
-
-Based on Lukas Martinelli [Py14](https://github.com/lukasmartinelli/py14)
-and [Py14/python-3](https://github.com/ProgVal/py14/tree/python-3) branch by Valentin
-Lorentz.
-
-# Contributing
-
-See [CONTRIBUTING.md](https://github.com/adsharma/py2many/blob/main/CONTRIBUTING.md)
-for how to test your changes and contribute to this project.
